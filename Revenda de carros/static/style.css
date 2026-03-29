@@ -1,0 +1,64 @@
+/* Define estilo geral da página */
+body {
+    font-family: Arial; /* muda a fonte do site */
+    background-color: #f4f4f4; /* cor de fundo (cinza claro) */
+    text-align: center; /* centraliza todo o conteúdo */
+}
+
+/* Estilo dos títulos */
+h1 {
+    color: #333; /* cor do texto (cinza escuro) */
+}
+
+/* Estilo dos links (botões) */
+a {
+    text-decoration: none; /* remove o sublinhado */
+    padding: 8px 12px; /* espaço interno (deixa com cara de botão) */
+    margin: 5px; /* espaço entre os botões */
+    background-color: #007BFF; /* cor de fundo (azul) */
+    color: white; /* cor do texto */
+    border-radius: 5px; /* bordas arredondadas */
+}
+
+/* Quando passa o mouse no botão */
+a:hover {
+    background-color: #0056b3; /* azul mais escuro */
+}
+
+/* Estilo do formulário */
+form {
+    background: white; /* fundo branco */
+    padding: 20px; /* espaço interno */
+    display: inline-block; /* deixa centralizado e ajustado ao conteúdo */
+    border-radius: 10px; /* bordas arredondadas */
+}
+
+/* ponto seleciona uma classe  */
+
+.but-excluir {
+    background-color: 	#FF0000;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 5px;
+    margin-left: 10px;
+    font-size: 14px;
+}
+
+/* efeito ao passar o mouse */
+.but-excluir:hover {
+    background-color: 	#FF4500;
+}
+
+.but-editar {
+    background-color:#696969; 
+    color: white;
+    padding: 6px 10px;
+    border-radius: 5px;
+    margin-left: 10px;
+    font-size: 14px;
+}
+
+/* efeito ao passar o mouse */
+.but-editar:hover {
+    background-color: 	#4F4F4F;
+}

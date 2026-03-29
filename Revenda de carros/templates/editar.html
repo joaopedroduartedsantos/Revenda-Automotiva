@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <title>Editar Carro</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<form method="POST">
+    <h1>Editar Carro</h1>
+    Marca: <input type="text" name="marca" value="{{ carro.marca }}"><br><br>
+    Modelo: <input type="text" name="modelo" value="{{ carro.modelo }}"><br><br>
+    Ano: <input type="number" name="ano" value="{{ carro.ano }}"><br><br>
+    Preço: <input type="number" name="preco" value="{{ carro.preco }}"><br><br>
+
+    <button type="submit">Salvar alterações</button>
+</form>
+
+<br>
+
+<a href="/listar">Voltar</a>
+</body>
+</html>

@@ -2,29 +2,44 @@
 <html>
 <head>
     <title>Carros</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
 
-    <!-- Título da página -->
     <h1>Carros Cadastrados</h1>
 
-    <!-- LOOP: percorre todos os carros enviados pelo Flask -->
-    {% for carro in carros %}
+    <!-- MENSAGENS (fica no topo) -->
+    {% with messages = get_flashed_messages() %}
+        {% if messages %}
+            {% for msg in messages %}
+                <p style="color: green;">{{ msg }}</p>
+                
+            {% endfor %}
+        {% endif %}
+    {% endwith %}
 
-        <!-- Mostra as informações de cada carro -->
+<form method="GET" action="/listar">
+    <input type="text" name="busca" placeholder="Buscar por marca ou modelo">
+    <button type="submit">Buscar</button>
+</form>
+
+<br>
+    
+    <!-- LISTAGEM -->
+    {% for carro in carros %}
         <p>
-            {{ carro.marca }} 
-            - {{ carro.modelo }} |
+            {{ carro.marca }} - {{ carro.modelo }} |
             Ano: {{ carro.ano }} |
             Preço: R$ {{ carro.preco }}
-        </p>
 
-    <!-- Fim do loop -->
+            
+            <a href="/excluir/{{ carro.id }}"class= 'but-excluir' onclick="return confirm('Tem certeza que deseja excluir?')">Excluir</a>
+            <a href="/editar/{{ carro.id }}"class='but-editar'>Editar</a>
+        </p>
     {% endfor %}
 
     <br>
 
-    <!-- Link para voltar para a página inicial -->
     <a href="/">Voltar</a>
 
 </body>
